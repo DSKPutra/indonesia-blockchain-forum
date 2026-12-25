@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Indonesia Blockchain Forum">
+  <title>Indonesia Blockchain Forum</title>
+  <rect width="64" height="64" rx="14" fill="#0b0a06"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="12.5" fill="none" stroke="#f5c518" stroke-opacity=".4" stroke-width="2"/>
+  <!-- IBF monogram, yellow on black, aligned with the official forum logo -->
+  <g fill="none" stroke="#f5c518" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter" transform="translate(3 0) skewX(-5)">
+    <path d="M10 18h8M14 18v28M10 46h8"/>
+    <path d="M25 18v28M25 18h6.5a7 7 0 0 1 0 14H25M25 32h7.5a7 7 0 0 1 0 14H25"/>
+    <path d="M43 46V18h11M43 31h9"/>
+  </g>
+</svg>
