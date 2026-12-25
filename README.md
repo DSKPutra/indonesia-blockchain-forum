@@ -1,2 +1,5 @@
-# indonesia-blockchain-forum
-Indonesia Blockchain Forum — coming soon. Content to follow.
+# Indonesia Blockchain Forum
+
+Learning, developing, and discussing blockchain.
+
+PWA static. © Dea Saka Kurnia Putra.
